@@ -1,0 +1,12 @@
+[tool.poetry]
+name = "agentic-simulation-system"
+version = "0.1.0"
+description = "Multi-agent framework for microservices stress-testing"
+authors = ["Munir Mohammed <munir@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+pydantic = "^2.0"
+httpx = "^0.25.0"
+prometheus-client = "^0.17.1"
+loguru = "^0.7.2"
