@@ -1,0 +1,6 @@
+langchain>=0.0.300
+pinecone-client>=2.2.4
+sentence-transformers>=2.2.2
+pandas>=2.1.0
+python-dotenv>=1.0.0
+beautifulsoup4>=4.12.0
