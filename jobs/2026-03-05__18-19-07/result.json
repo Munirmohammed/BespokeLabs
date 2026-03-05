@@ -1,0 +1,29 @@
+{
+    "id": "5e6c6642-8578-463e-a7b4-f2f23e198550",
+    "started_at": "2026-03-05T18:19:07.104728",
+    "finished_at": "2026-03-05T18:20:53.749897",
+    "n_total_trials": 1,
+    "stats": {
+        "n_trials": 1,
+        "n_errors": 0,
+        "evals": {
+            "oracle__adhoc": {
+                "n_trials": 1,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 1.0
+                    }
+                ],
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "task_bespokelabs_com__Hdy4Z9M"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        }
+    }
+}

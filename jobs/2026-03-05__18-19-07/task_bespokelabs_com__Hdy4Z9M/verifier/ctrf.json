@@ -1,0 +1,38 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 2,
+            "passed": 2,
+            "failed": 0,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1772724042.8361545,
+            "stop": 1772724043.0622675
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_main_execution",
+                "status": "passed",
+                "duration": 0.2014721660016221,
+                "start": 1772724042.8583121,
+                "stop": 1772724043.060462,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_database_records",
+                "status": "passed",
+                "duration": 0.0007466970018867869,
+                "start": 1772724043.06074,
+                "stop": 1772724043.0618865,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}
