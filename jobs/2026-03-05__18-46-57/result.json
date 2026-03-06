@@ -1,0 +1,28 @@
+{
+    "id": "862166a0-12fa-48b0-94d9-02f88842b90d",
+    "started_at": "2026-03-05T18:46:57.584797",
+    "finished_at": "2026-03-05T18:49:08.802775",
+    "n_total_trials": 2,
+    "stats": {
+        "n_trials": 2,
+        "n_errors": 2,
+        "evals": {
+            "terminus-2__moonshotai-kimi-k2-instruct-0905__adhoc": {
+                "n_trials": 0,
+                "n_errors": 2,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "reward_stats": {},
+                "exception_stats": {
+                    "BadRequestError": [
+                        "task_bespokelabs_com__SmWhYfA",
+                        "task_bespokelabs_com__7Ax6HCB"
+                    ]
+                }
+            }
+        }
+    }
+}
